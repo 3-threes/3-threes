@@ -34,7 +34,7 @@
 </p>
 
 <p align="center">
-  <!-- CAT_MOOD_START --><img src="./assets/coding-cat.gif" alt="coding cat" height="102" /><!-- CAT_MOOD_END -->
+  <!-- CAT_MOOD_START --><img src="./assets/sleeping-cat.gif" alt="sleeping cat" height="102" /><!-- CAT_MOOD_END -->
   &nbsp;&nbsp;
   <img src="./assets/pixel-coffee.gif" alt="coffee" height="102" />
 </p>
